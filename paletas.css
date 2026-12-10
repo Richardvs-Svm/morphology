@@ -1,0 +1,46 @@
+/* PALETA ELEGIDA — Terracota y pergamino con acento azul petróleo. */
+/* Terracota y pergamino */
+/* Acento azul petróleo complementario para «de Insectos». */
+body[data-palette="tierra"]{--paper:#fcf8f2;--ink:#4a3028;--teal:#934a30;--muted:#6b594e;--line:#dfd0c0;--palette-title:#4f2f27;--palette-italic:#356970;--palette-hero:#fbf6ed;--palette-card:#fffdf9;--palette-tint:#f3e5d4;--palette-hover:#eddbc4;--palette-sidebar:#fffdf9;--palette-secondary:#735b46;--palette-rule:#ad8261}
+
+/* Oliva y salvia */
+body[data-palette="oliva"]{--paper:#fafbf7;--ink:#3d4632;--teal:#586641;--muted:#606951;--line:#d4dbc9;--palette-title:#39472f;--palette-italic:#61704a;--palette-hero:#f7f8ef;--palette-card:#fffffc;--palette-tint:#eef1e3;--palette-hover:#e5ead4;--palette-sidebar:#f0f3e8;--palette-secondary:#58664b;--palette-rule:#8c9a74}
+
+/* Ciruela y pizarra */
+body[data-palette="ciruela"]{--paper:#fcfaf9;--ink:#3e3445;--teal:#5d536a;--muted:#635e68;--line:#dbd4df;--palette-title:#49364f;--palette-italic:#6c5577;--palette-hero:#faf6f1;--palette-card:#fffdfc;--palette-tint:#f0ecf2;--palette-hover:#e7e0eb;--palette-sidebar:#f2eff4;--palette-secondary:#626c79;--palette-rule:#9b89a8}
+/* Colores de la página principal; la fotografía conserva sus tonos originales. */
+body[data-palette]{color:var(--ink);background:var(--paper)}
+body[data-palette]::selection{background:var(--palette-tint);color:var(--ink)}
+body[data-palette] .brand-mark{background:var(--palette-title);color:#fff}
+body[data-palette] .course-header,body[data-palette] .fly-window{background:var(--palette-hero);border-color:var(--line)}
+body[data-palette] .header-copy .eyebrow{color:var(--palette-secondary)}
+body[data-palette] .header-copy h1{color:var(--palette-title);text-shadow:0 1px 0 var(--palette-hero)}
+body[data-palette] .header-copy h1 em{color:var(--palette-italic)}
+body[data-palette] .photo-caption{color:var(--muted);background:var(--paper)}
+body[data-palette] .course-sidebar{background:var(--palette-sidebar)}
+body[data-palette] .search,body[data-palette] .menu-toggle{background:var(--palette-card);border-color:var(--line)}
+body[data-palette] .search input::placeholder{color:var(--muted)}
+body[data-palette] .nav-number{color:var(--muted)}
+body[data-palette] .topic-select:hover{background:var(--palette-hover)}
+body[data-palette] .topic-select[aria-current=page]{background:var(--teal);border-color:var(--teal);color:#fff}
+body[data-palette] .topic-select[aria-current=page] .nav-number{color:#fff}
+body[data-palette] .resource-card{background:var(--palette-card);border-color:var(--line)}
+body[data-palette] .resource-card--activity{background:var(--palette-tint)}
+body[data-palette] .resource-card .eyebrow{color:var(--palette-secondary)}
+body[data-palette] .resource-cta{color:var(--teal);border-color:var(--palette-rule)}
+body[data-palette] .resource-card:hover,body[data-palette] .resource-card:focus-visible{background:var(--palette-hover);border-color:var(--teal);box-shadow:0 5px 18px #00000010}
+body[data-palette] .topic-pagination button{border-color:var(--line)}
+body[data-palette] .topic-pagination button:hover:not(:disabled){background:var(--palette-hover);border-color:var(--teal)}
+
+
+/* Terracota: índice más claro y texto oscuro para facilitar la lectura. */
+body[data-palette="tierra"] .course-sidebar{color:var(--ink)}
+body[data-palette="tierra"] .topic-select:not([aria-current]){color:var(--ink)}
+
+/* Enlaces de recursos: el mismo acento del título, con una flecha discreta. */
+body[data-palette="tierra"] .resource-cta{color:var(--palette-italic);border-color:currentColor}
+body[data-palette="tierra"] .resource-cta::after{content:"\2192";display:inline-block;margin-left:.4em}
+
+/* El símbolo φ comparte el acento del título y de los enlaces. */
+body[data-palette="tierra"] .brand-mark{background:var(--palette-italic);color:#fff}
+
