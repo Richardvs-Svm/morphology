@@ -21,7 +21,7 @@ function updatePagination(){
   previous.disabled = position<=0;
   next.disabled = position<0||position>=shown.length-1;
 }
-function closeMenu(){sidebar.classList.remove('menu-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='Ver temas';}
+function closeMenu(){sidebar.classList.remove('menu-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='Menú de temas';}
 
 // El fragmento #tema-01 permite guardar y compartir el tema seleccionado.
 // pushState conserva Atrás/Adelante cuando se navega entre temas.
@@ -61,7 +61,7 @@ document.querySelector('.clear-search').addEventListener('click',()=>{search.val
 menuToggle.addEventListener('click',()=>{
   const open=menuToggle.getAttribute('aria-expanded')!=='true';
   menuToggle.setAttribute('aria-expanded',String(open));
-  menuToggle.textContent=open?'Cerrar temas':'Ver temas';
+  menuToggle.textContent=open?'Cerrar temas':'Menú de temas';
   sidebar.classList.toggle('menu-open',open);
 });
 for(const button of [previous,next])button.addEventListener('click',()=>{

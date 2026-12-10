@@ -18,7 +18,8 @@ body[data-palette] .header-copy h1{color:var(--palette-title);text-shadow:0 1px 
 body[data-palette] .header-copy h1 em{color:var(--palette-italic)}
 body[data-palette] .photo-caption{color:var(--muted);background:var(--paper)}
 body[data-palette] .course-sidebar{background:var(--palette-sidebar)}
-body[data-palette] .search,body[data-palette] .menu-toggle{background:var(--palette-card);border-color:var(--line)}
+body[data-palette] .search{background:var(--palette-card);border-color:var(--line)}
+body[data-palette] .menu-toggle{background:var(--palette-italic);border-color:var(--palette-italic);color:#fff}
 body[data-palette] .search input::placeholder{color:var(--muted)}
 body[data-palette] .nav-number{color:var(--muted)}
 body[data-palette] .topic-select:hover{background:var(--palette-hover)}
